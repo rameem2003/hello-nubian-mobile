@@ -32,8 +32,14 @@ const _layout = () => {
         tabBarActiveBackgroundColor: "#34368E",
         tabBarActiveTintColor: "#fff",
         tabBarInactiveTintColor: "#000",
-        tabBarLabelStyle: { fontSize: 12, fontWeight: "bold" },
+        tabBarShowLabel: false,
+        tabBarIconStyle: {
+          flex: 1,
+          justifyContent: "center",
+          alignItems: "center",
+        },
         tabBarStyle: {
+          paddingBottom: 0,
           borderTopLeftRadius: 50,
           borderTopRightRadius: 50,
           borderBottomLeftRadius: 50,
@@ -56,7 +62,6 @@ const _layout = () => {
         name="index"
         options={{
           title: "Home",
-          tabBarLabel: "HOME",
           tabBarIcon: ({ focused }) => (
             <Entypo name="home" size={24} color={focused ? "#fff" : "#000"} />
           ),
@@ -84,7 +89,6 @@ const _layout = () => {
               name="users"
               size={24}
               color={focused ? "#fff" : "#000"}
-              title="Profile"
             />
           ),
         }}
